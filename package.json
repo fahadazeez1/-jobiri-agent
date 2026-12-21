@@ -1,0 +1,23 @@
+{
+  "name": "jobiri-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node src/main.ts start",
+    "dev": "node src/main.ts dev",
+    "test": "node --test 'test/*.test.ts'",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@livekit/agents": "^1.12.1",
+    "@livekit/rtc-node": "^1.2.4",
+    "livekit-server-sdk": "^2.20.2",
+    "zod": "^4.1.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
