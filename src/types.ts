@@ -29,6 +29,16 @@ export interface Skill {
   description: string;
 }
 
+export interface JobInfo {
+  department: string;
+  location: string;
+  workMode: string;
+  employmentType: string;
+  description: string;
+  responsibilities: string[];
+  requirements: string[];
+}
+
 export interface Interview {
   interviewId: string;
   candidateName: string;
@@ -36,6 +46,8 @@ export interface Interview {
   company: string;
   /** Technical words from the job, so they are heard correctly. */
   jobWords?: string[];
+  /** What the AI may tell the candidate. It has no salary, level or experience. */
+  jobInfo?: JobInfo;
   setup: {
     scripts: { video: Script; phone?: Script }; calling?: { voicemail: string };
     skills: Skill[]; neverAsk: string; instructions: string; integrityChecks: string[]; recordVideo?: boolean; recordScreen?: boolean;
